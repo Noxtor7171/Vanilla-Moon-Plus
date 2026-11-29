@@ -1,4 +1,33 @@
 # Vanilla Moon+
+<img align="right" src="icon.png" alt="Vanilla Moon+" title="Vanilla Moon+" height="72" />
+
+## 📻 Notice board ##
+Support for 1.6.1-1.21.8 and 1.21.9-26.3. Horizon support is available! Have fun!
+#
+### A subtle visual enhancement for Minecraft's vanilla moon.
+
+This resource pack keeps the original moon texture and all eight moon phases while giving them a slightly cooler color palette and a softer glow. The goal is to improve the atmosphere without changing the recognizable vanilla style.
+
+### Features:
+🌙 Preserves all 8 vanilla moon phases
+
+❄️ Slightly cooler color palette
+
+✨ Softer moon glow
+
+🎮 Vanilla-friendly appearance
+
+📦 Lightweight and compatible with other resource packs
+
+### Comparison: 
+
+| Vanilla | Vanilla Moon+ |
+|:-------:|:-------------:|
+| ![Vanilla moon image](https://cdn.modrinth.com/data/cached_images/43db6ace84c732d34971044968608aa5054a07c0.png) | ![Vanilla Moon+ image](https://cdn.modrinth.com/data/cached_images/ebff99575633a39ff93cb4be8801b6f838785c14.png) |
+
+---
+
+## Repository notes
 
 Gives the vanilla moon a cooler color palette while preserving the original texture and all 8 moon phases. A subtle visual tweak that blends naturally with Minecraft.
 
