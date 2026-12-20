@@ -2,9 +2,7 @@
 <img align="right" src="icon.png" alt="Vanilla Moon+" title="Vanilla Moon+" height="72" />
 
 ## 📻 Notice board ##
-Support for 1.6.1-1.21.8 and 1.21.9-26.3. Horizon support is available! Have fun!
-#
-### A subtle visual enhancement for Minecraft's vanilla moon.
+Support for 1.6.1-1.21.8 and 1.21.9-26.4. Have fun!
 
 This resource pack keeps the original moon texture and all eight moon phases while giving them a slightly cooler color palette and a softer glow. The goal is to improve the atmosphere without changing the recognizable vanilla style.
 
